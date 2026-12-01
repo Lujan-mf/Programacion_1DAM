@@ -150,6 +150,7 @@ public class Taller {
     // TODO 2: imprimir el informe gráfico de reparaciones.
     public void imprimirGraficoCostes(int eurosPorAsterisco) {
         throw new UnsupportedOperationException("Pendiente");
+        
     }
 
     // TODO 3: localizar el primer coche con revisión pendiente.
