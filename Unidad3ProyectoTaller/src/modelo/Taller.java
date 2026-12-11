@@ -142,34 +142,145 @@ public class Taller {
         return texto.toString();
     }
 
+    
+    
+//    Clasificación del mantenimiento (relacionado con el ejercicio 1 de la UD2). 
+//    clasificarMantenimiento(String matricula): busca el coche por matrícula. Devuelve 
+//    "NO_ENCONTRADO" si no existe; "URGENTE" si su coste de reparación es de al menos 500 € 
+//    o tiene al menos 200 000 km; "REVISION" si no es urgente y tiene al menos 100 000 km o un 
+//    coste de al menos 200 €; "NORMAL" en cualquier otro caso. Supón que la matrícula no es null. 
+//    Ejemplo: 150 000 km y 100 € → REVISION; 50 000 km y 500 € → URGENTE. 
+
     // TODO 1: clasificar el estado de mantenimiento.
     public String clasificarMantenimiento(String matricula) {
-        throw new UnsupportedOperationException("Pendiente");
-    }
+        for (Coche coche : coches) {
+        	if (coche.getMatricula().equals(matricula)) {
+                double coste = coche.getCosteReparacion();
+                int km = coche.getKilometros();
 
+                if (coste >= 500 || km >= 200000) {
+                    return "URGENTE";
+                } else if (km >= 100000 || coste >= 200) {
+                    return "REVISION";
+                } else {
+                    return "NORMAL";
+                }
+            }
+        }
+
+        return "NO_ENCONTRADO";
+		}
+    
+
+    
+    
+//    2. Informe gráfico de reparaciones (relacionado con el ejercicio 2). imprimirGraficoCostes(int eurosPorAsterisco): 
+//    	imprime una fila por coche, comenzando por su matrícula, seguida de un asterisco por cada tramo completo de 
+//    	eurosPorAsterisco euros de coste. Utiliza bucles anidados; el parámetro es positivo. Con costes 120, 80 y 300 y escala 100,
+//    	las tres filas contienen respectivamente 1, 0 y 3 asteriscos. Si el taller está vacío no imprime nada.
     // TODO 2: imprimir el informe gráfico de reparaciones.
     public void imprimirGraficoCostes(int eurosPorAsterisco) {
-        throw new UnsupportedOperationException("Pendiente");
+    	for (Coche coche : coches) {
+            System.out.print(coche.getMatricula() + ": ");
+
+            int numAsteriscos = (int) (coche.getCosteReparacion() / eurosPorAsterisco);
+            for (int i = 0; i < numAsteriscos; i++) {
+                System.out.print("*");
+            }
+
+            System.out.println();
+        }
         
     }
 
+    
+    
+    
+//    3. Primera revisión pendiente (relacionado con el ejercicio 3). primeroPendienteRevision(int intervalo, int margen):
+//    	las revisiones se realizan cada intervalo kilómetros. Busca el primer coche, en orden de inserción, que esté a una 
+//    	distancia menor o igual que margen de su siguiente revisión. Si su kilometraje es un múltiplo del intervalo, la distancia 
+//    	es 0. Supón intervalo positivo y 0 ≤ margen < intervalo. Devuelve el objeto encontrado o null. Ejemplo: 
+//    		kilómetros [12 000, 19 500, 29 900], intervalo 10 000 y margen 500 → segundo coche. Practica búsqueda, módulo y break.
     // TODO 3: localizar el primer coche con revisión pendiente.
     public Coche primeroPendienteRevision(int intervalo, int margen) {
-        throw new UnsupportedOperationException("Pendiente");
-    }
+		Coche res = null;
+		for (Coche coche : coches) {
+			int faltaParaRevision = intervalo - coche.getKilometros()%intervalo;
+			if (faltaParaRevision<=margen) {
+				res = coche;
+				break;
+			}
+		}
+		return res;
+	}
     
+    
+    
+//    4. Presupuesto recursivo (relacionado con el ejercicio 4). getCosteTotalRecursivo(): 
+//    	calcula la suma de los costes de reparación sin utilizar bucles. Crea un método 
+//    	auxiliar recursivo con un índice: al llegar al final de la lista, la suma restante es 0;
+//    en otro caso, suma el coste del coche actual y el resultado de la llamada para el índice siguiente. 
+//    Con costes [120, 80, 300] devuelve 500. Un taller vacío devuelve 0.
     // TODO 4: calcular el presupuesto de forma recursiva.
     public double getCosteTotalRecursivo() {
-        throw new UnsupportedOperationException("Pendiente");
+    	return auxiliar(coches.size()-1);
+	}
+	
+
+	private double auxiliar(int i) {
+		double res;
+		if (i==0) {
+			res=coches.get(0).getCosteReparacion();
+		} else {
+			res=coches.get(i).getCosteReparacion() + auxiliar(i-1);
+		}
+		return res;
     }
 
+    
+    
+//    5. Grupo de reparaciones (relacionado con el ejercicio 6). primeraVentanaObjetivo(int longitud, double objetivo): 
+//    	devuelve la posición de inicio del primer grupo de longitud coches consecutivos cuya suma de costes alcance o supere 
+//    	el objetivo. Si no existe, devuelve -1. Supón que longitud está entre 1 y el tamaño de la lista. Ejemplo: costes [200, 100, 500, 300, 200], 
+//    	longitud 3 y objetivo 900 → 1. No ordenes la lista.
     // TODO 5: buscar un grupo consecutivo de reparaciones.
     public int primeraVentanaObjetivo(int longitud, double objetivo) {
-        throw new UnsupportedOperationException("Pendiente");
+    	for (int i = 0; i <= coches.size() - longitud; i++) {
+            double suma = 0;
+            for (int j = i; j < i + longitud; j++) {
+                suma += coches.get(j).getCosteReparacion();
+            }
+
+            if (suma >= objetivo) {
+                return i;
+            }
+        }
+
+        return -1;
     }
 
+    
+    
+//    6. Alternating repair costs (relacionado con el ejercicio 7, inglés). alternatesRepairCost(double threshold): 
+//    	check whether consecutive cars alternate between low-cost repairs (cost < threshold) and high-cost repairs (cost >= threshold). 
+//    	Return true for an empty list or a list with one car. Use English variable names. Example: costs [80, 300, 120, 500], threshold 200 → true; [80, 120, 300] → false.
+//    
     // TODO 6: comprobar la alternancia de cargas de trabajo.
     public boolean alternatesRepairCost(double threshold) {
-        throw new UnsupportedOperationException("Pendiente");
+    	if (coches.size() <= 1) {
+            return true;
+        }
+
+        for (int i = 0; i < coches.size() - 1; i++) {
+            boolean isCurrentLow = coches.get(i).getCosteReparacion() < threshold;
+            boolean isNextLow = coches.get(i + 1).getCosteReparacion() < threshold;
+
+            // Si ambos son de bajo coste o ambos son de alto coste, no alternan
+            if (isCurrentLow == isNextLow) {
+                return false;
+            }
+        }
+
+        return true;
     }
 }

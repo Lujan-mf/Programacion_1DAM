@@ -384,3 +384,42 @@
 2026-12-11 07:22:55.200: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-11 07:22:55.200: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-11 07:22:57.939: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 08:24:12.088: [INFO] CurrentProfilePath: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:24:12.088: [INFO] Profiles total count: 1
+2026-12-11 08:24:12.088: [INFO] Profile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:24:12.088: [INFO] LastUsedProfileDir: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:24:12.088: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:24:12.088: [INFO] OnDoneLoading sync enabled: 0
+2026-12-11 08:24:12.088: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-11 08:24:12.088: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-11 08:24:12.088: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 08:28:18.872: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 08:31:30.587: [INFO] CurrentProfilePath: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:31:30.587: [INFO] Profiles total count: 1
+2026-12-11 08:31:30.587: [INFO] Profile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:31:30.587: [INFO] LastUsedProfileDir: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:31:30.587: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:31:30.587: [INFO] OnDoneLoading sync enabled: 0
+2026-12-11 08:31:30.587: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-11 08:31:30.587: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-11 08:31:30.587: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 08:32:56.339: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 08:34:11.879: [INFO] CurrentProfilePath: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:34:11.879: [INFO] Profiles total count: 1
+2026-12-11 08:34:11.879: [INFO] Profile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:34:11.879: [INFO] LastUsedProfileDir: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:34:11.879: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:34:11.879: [INFO] OnDoneLoading sync enabled: 0
+2026-12-11 08:34:11.879: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-11 08:34:11.879: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-11 08:34:11.879: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 08:51:56.548: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-11 08:52:59.826: [INFO] CurrentProfilePath: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:52:59.826: [INFO] Profiles total count: 1
+2026-12-11 08:52:59.826: [INFO] Profile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:52:59.826: [INFO] LastUsedProfileDir: C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-11 08:52:59.826: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=C:\Users\ml.martinez\Documents\GitHub\Programacion_1DAM\Programacion_1DAM\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-11T07:22:57.794Z
+2026-12-11 08:52:59.826: [INFO] OnDoneLoading sync enabled: 0
+2026-12-11 08:52:59.826: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-11 08:52:59.826: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-11 08:52:59.826: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

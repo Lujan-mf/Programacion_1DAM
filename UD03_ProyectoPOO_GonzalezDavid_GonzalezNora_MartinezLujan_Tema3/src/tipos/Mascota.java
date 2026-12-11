@@ -1,18 +1,21 @@
 package tipos;
 
 import java.time.LocalDateTime;
+import java.util.Objects;
+
+
 
 public class Mascota {
-	private final String nombre;
+	private final String id;
 	private Raza raza;
 
 	private LocalDateTime fechaInicio;
 	private Color color;
 	private Estado estado;
-	private Precio precio;
+	private Double Precio;
 
-	public Mascota(String nombre, Raza raza, LocalDateTime fechaInicio, Color color, Estado estado, Precio precio) {
-		if (nombre == null || nombre.trim().isEmpty()) {
+	public Mascota(String id, Raza raza, LocalDateTime fechaInicio, Color color, Estado estado, Double Precio) {
+		if (id == null || id.trim().isEmpty()) {
 			throw new IllegalArgumentException("El nombre no puede estar vacío.");
 		}
 		if (raza == null) {
@@ -24,42 +27,69 @@ public class Mascota {
 		if (color == null) {
 			throw new IllegalArgumentException("El color no puede estar vacío.");
 		}
-		this.nombre = nombre;
+		if (Precio == null) {
+			throw new IllegalArgumentException("El precio no puede estar vacío.");
+		}
+		if (Precio < 0) {
+		    throw new IllegalArgumentException("El precio no puede ser negativo.");
+		}
+		
+		this.id = id;
 		this.raza = raza;
 		this.fechaInicio = fechaInicio;
 		this.color = color;
 		this.estado = estado;
-		this.precio = precio;
+		this.Precio = Precio;
 
 	}
+	
+	
 
+	
 	public Raza getRaza() {
 		return raza;
 	}
+
 
 	public void setRaza(Raza raza) {
 		this.raza = raza;
 	}
 
+
 	public LocalDateTime getFechaInicio() {
 		return fechaInicio;
 	}
+
 
 	public void setFechaInicio(LocalDateTime fechaInicio) {
 		this.fechaInicio = fechaInicio;
 	}
 
+
 	public Color getColor() {
 		return color;
 	}
+
 
 	public void setColor(Color color) {
 		this.color = color;
 	}
 
-	public String getNombre() {
-		return nombre;
+
+	public Double getPrecio() {
+		return Precio;
 	}
+
+
+	public void setPrecio(Double precio) {
+		Precio = precio;
+	}
+
+
+	public String getId() {
+		return id;
+	}
+
 
 	public int calcularEdad() {
 		return LocalDateTime.now().getYear() - fechaInicio.getYear();
@@ -73,17 +103,30 @@ public class Mascota {
 		this.estado = estado;
 	}
 
-	public Precio getPrecio() {
-		return precio;
-	}
-
-	public void setPrecio(Precio precio) {
-		this.precio = precio;
-	}
 
 	@Override
-	public String toString() {
-		return "Perro [ " + nombre + ", " + raza + ", " + calcularEdad() + " año " + ", " + color + ", " + estado + "]";
+	public int hashCode() {
+		return Objects.hash(id);
 	}
 
+
+
+
+
+	public boolean equals(Object obj) {
+		if (this == obj) //Mira si los objetos son iguales
+			return true;
+		if (obj == null) //Mira si el bjeto a meter es nulo
+			return false;
+		if (getClass() != obj.getClass()) //Mira si las clases son diferentes
+			return false;
+		Mascota other = (Mascota) obj;
+		return Objects.equals(id, other.id);
+	}
+	
+	@Override
+	public String toString() {
+		return "Mascota " + "["  + id + ", " + raza + ", " + calcularEdad() + " año " + ", " + color + ", " + estado + ", " + Precio + "€" + "]";
+	}
+	
 }
