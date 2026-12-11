@@ -1726,3 +1726,5 @@
 {"logTime": "1211/085259", "level": "INFO", "message": "Preference changed: name=edge_rewards.hva_promotions, new_value=[object], source=unknown"}
 {"logTime": "1211/085309", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
 {"logTime": "1211/085309", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
+{"logTime": "1211/114352", "level": "INFO", "message": "Preference changed: name=sessions.event_log, new_value=[object], source=unknown"}
+{"logTime": "1211/114402", "level": "INFO", "message": "PrefStore write completed: store=4, success=true"}
